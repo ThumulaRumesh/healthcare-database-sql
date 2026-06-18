@@ -60,7 +60,7 @@ The script includes 8 role-based reporting queries, including: viewing a patient
 
 1. Open `kandy_hospital_database.sql` in SQL Server Management Studio (or another SQL Server-compatible client)
 2. Execute the script — it creates the database, all 9 tables, inserts sample data, and runs the reporting queries
-3. Review `ER_diagram.png` for the visual schema and `report.pdf` for the full design rationale and normalization walkthrough
+3. Review `ER_diagram.png` for the visual schema and `Hospital_Database_Report.pdf` for the full design rationale and normalization walkthrough
 
 ## Tech Stack
 
